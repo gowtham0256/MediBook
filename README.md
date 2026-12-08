@@ -6,7 +6,7 @@ A modern, responsive full-stack healthcare appointment booking application built
 
 ## Project Overview
 
-MediBook is a full-stack single-page web application (SPA) paired with a RESTful Node.js/Express API and MongoDB database. Patients can browse and filter doctors, preview profiles, book or reschedule appointments against real-time slot availability, and submit reviews after completed visits. Doctors and admins sign in to role-protected dashboards to confirm, complete, or cancel appointments, configure clinic schedules, and provision doctor accounts.
+MediBook is a MERN-stack single-page web application (SPA) paired with a RESTful Node.js/Express API and MongoDB database. Patients can browse and filter doctors, preview profiles, book or reschedule appointments against real-time slot availability, and submit reviews after completed visits. Doctors and admins sign in to role-protected dashboards to confirm, complete, or cancel appointments, configure clinic schedules, and provision doctor accounts.
 
 ---
 
