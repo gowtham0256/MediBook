@@ -1,6 +1,6 @@
 # MediBook — Doctor Appointment Booking System
 
-A modern, responsive full-stack healthcare appointment booking application built with **React 19**, **Express 5**, **MongoDB**, and **CSS3**. MediBook helps patients discover verified specialists, book live clinic time slots, and manage visits, while giving doctors and administrators dedicated workspaces to manage schedules, appointments, and clinic records.
+A modern, responsive MERN-stack healthcare appointment booking application built with **React 19**, **Express 5**, **MongoDB**, and **CSS3**. MediBook helps patients discover verified specialists, book live clinic time slots, and manage visits, while giving doctors and administrators dedicated workspaces to manage schedules, appointments, and clinic records.
 
 ---
 
